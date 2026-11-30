@@ -29,24 +29,105 @@
 
 </header>
 
+<section class="mb-10">
+
+                <div class="flex items-center justify-between mb-5">
+
+                    <div>
+                        <h2 class="text-2xl font-bold">Vue d'ensemble</h2>
+                        <p class="text-gray-500 text-sm mt-1">
+                            Les performances de votre inventaire
+                        </p>
+                    </div>
+
+                    <span class="text-xs bg-green-100 text-green-800 px-4 py-2 rounded-full">
+                        ● Inventaire
+                    </span>
+
+                </div>
 
 
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
 
-<div class="flex w-full min-h-screen">
+                  
+                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
 
-    <button id="btn" class="h-fit text-3xl text-green-900 p-3">
-        ☰
-    </button>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">Références</span>
+                            <span class="w-10 h-10 rounded-xl bg-green-100 flex items-center justify-center">
+                                🌱
+                            </span>
+                        </div>
 
-    <aside id="sidebar" class="hidden w-1/5 bg-green-200 p-5">
-        <h2 class="font-bold text-xl">Filtres</h2>
-    </aside>
+                        <h3 id="total-plants" class="text-3xl font-bold mt-4">
+                            0
+                        </h3>
 
-    <main class="flex-1 bg-green-50">
-        
-    </main>
+                        <p class="text-xs text-gray-400 mt-2">Plantes enregistrées</p>
 
-</div>
+                    </article>
+
+
+                
+                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
+
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">Stock total</span>
+                            <span class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center">
+                                📦
+                            </span>
+                        </div>
+
+                        <h3 id="total-quantity" class="text-3xl font-bold mt-4">
+                            0
+                        </h3>
+
+                        <p class="text-xs text-gray-400 mt-2">Unités disponibles</p>
+
+                    </article>
+
+
+                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
+
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">Valeur du stock</span>
+                            <span class="w-10 h-10 rounded-xl bg-yellow-100 flex items-center justify-center">
+                                💰
+                            </span>
+                        </div>
+
+                        <h3 id="total-value" class="text-3xl font-bold mt-4">
+                            0 DH
+                        </h3>
+
+                        <p class="text-xs text-gray-400 mt-2">Valeur totale estimée</p>
+
+                    </article>
+
+
+                   
+                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
+
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">Stock critique</span>
+                            <span class="w-10 h-10 rounded-xl bg-red-100 flex items-center justify-center">
+                                ⚠️
+                            </span>
+                        </div>
+
+                        <h3 id="critical-stock-count" class="text-3xl font-bold mt-4 text-red-600">
+                            0
+                        </h3>
+
+                        <p class="text-xs text-gray-400 mt-2">Plantes à réapprovisionner</p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
 
 
 
