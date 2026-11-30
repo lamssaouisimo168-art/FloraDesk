@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": 1,
+    "name": "Monstera",
+    "scientificName": "Monstera deliciosa",
+    "category": "Plante d'intérieur",
+    "exposure": "Indirecte",
+    "quantity": 12,
+    "price": 150,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lavande",
+    "scientificName": "Lavandula angustifolia",
+    "category": "Aromatique",
+    "exposure": "Soleil",
+    "quantity": 4,
+    "price": 35,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lavandula_angustifolia.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Citronnier",
+    "scientificName": "Citrus limon",
+    "category": "Arbre fruitier",
+    "exposure": "Soleil",
+    "quantity": 8,
+    "price": 120,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Citrus_limon.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Aloe Vera",
+    "scientificName": "Aloe vera",
+    "category": "Succulente",
+    "exposure": "Soleil",
+    "quantity": 3,
+    "price": 45,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloe_vera.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Basilic",
+    "scientificName": "Ocimum basilicum",
+    "category": "Aromatique",
+    "exposure": "Soleil",
+    "quantity": 20,
+    "price": 15,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ocimum_basilicum.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Rosier",
+    "scientificName": "Rosa",
+    "category": "Fleur",
+    "exposure": "Soleil",
+    "quantity": 6,
+    "price": 80,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa_chinensis.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Hibiscus",
+    "scientificName": "Hibiscus rosa-sinensis",
+    "category": "Fleur",
+    "exposure": "Soleil",
+    "quantity": 10,
+    "price": 65,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hibiscus_rosa-sinensis.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Ficus elastica",
+    "scientificName": "Ficus elastica",
+    "category": "Plante d'intérieur",
+    "exposure": "Indirecte",
+    "quantity": 7,
+    "price": 180,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ficus_elastica.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Lys de la paix",
+    "scientificName": "Spathiphyllum wallisii",
+    "category": "Plante d'intérieur",
+    "exposure": "Ombre",
+    "quantity": 5,
+    "price": 95,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Spathiphyllum_wallisii.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sansevieria",
+    "scientificName": "Dracaena trifasciata",
+    "category": "Plante d'intérieur",
+    "exposure": "Indirecte",
+    "quantity": 14,
+    "price": 75,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sansevieria_trifasciata.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Pothos",
+    "scientificName": "Epipremnum aureum",
+    "category": "Plante d'intérieur",
+    "exposure": "Indirecte",
+    "quantity": 18,
+    "price": 55,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Figuier lyre",
+    "scientificName": "Ficus lyrata",
+    "category": "Plante d'intérieur",
+    "exposure": "Indirecte",
+    "quantity": 4,
+    "price": 220,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ficus_lyrata.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Zamioculcas",
+    "scientificName": "Zamioculcas zamiifolia",
+    "category": "Plante d'intérieur",
+    "exposure": "Indirecte",
+    "quantity": 9,
+    "price": 110,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zamioculcas_zamiifolia.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Orchidée",
+    "scientificName": "Phalaenopsis",
+    "category": "Fleur",
+    "exposure": "Indirecte",
+    "quantity": 6,
+    "price": 160,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Figuier de Barbarie",
+    "scientificName": "Opuntia ficus-indica",
+    "category": "Cactus",
+    "exposure": "Soleil",
+    "quantity": 11,
+    "price": 50,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Olivier",
+    "scientificName": "Olea europaea",
+    "category": "Arbre fruitier",
+    "exposure": "Soleil",
+    "quantity": 3,
+    "price": 250,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olea_europaea.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Romarin",
+    "scientificName": "Salvia rosmarinus",
+    "category": "Aromatique",
+    "exposure": "Soleil",
+    "quantity": 16,
+    "price": 30,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosmarinus_officinalis.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Menthe",
+    "scientificName": "Mentha spicata",
+    "category": "Aromatique",
+    "exposure": "Soleil",
+    "quantity": 2,
+    "price": 20,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mentha_spicata.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Bougainvillier",
+    "scientificName": "Bougainvillea",
+    "category": "Plante grimpante",
+    "exposure": "Soleil",
+    "quantity": 13,
+    "price": 90,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bougainvillea_glabra.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Géranium",
+    "scientificName": "Pelargonium",
+    "category": "Fleur",
+    "exposure": "Soleil",
+    "quantity": 5,
+    "price": 40,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelargonium.jpg"
+  }
+]
