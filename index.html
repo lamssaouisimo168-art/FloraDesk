@@ -6,7 +6,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>FloraDesk</title>
 </head>
-<body>
+<body class="bg-gray-200">
 
 
 
@@ -17,121 +17,116 @@
             <h1 class="font-bold text-3xl text-green-800">FloraDesk</h1>
         </div>
 
-        <nav class="flex items-center gap-10">
-            <a href="#" class="font-semibold text-[20px] text-green-900 transition-transform duration-300 hover:scale-150">Accueil</a>
-
-            <a href="#" class="font-semibold text-[20px] text-green-900 transition-transform duration-300 hover:scale-150">Produits</a>
-
-            <a href="#" class="font-semibold text-[20px] text-green-900 transition-transform duration-300 hover:scale-150">Favoris</a>
-
-            <a href="#" class="font-semibold text-[20px] text-green-900 transition-transform duration-300 hover:scale-150">Panier</a>
-        </nav>
+        <span class="text-green-900 text-sm">
+    ● Système opérationnel
+</span>
 
 </header>
-
-<section class="mb-10">
-
-                <div class="flex items-center justify-between mb-5">
-
-                    <div>
-                        <h2 class="text-2xl font-bold">Vue d'ensemble</h2>
-                        <p class="text-gray-500 text-sm mt-1">
-                            Les performances de votre inventaire
-                        </p>
-                    </div>
-
-                    <span class="text-xs bg-green-100 text-green-800 px-4 py-2 rounded-full">
-                        ● Inventaire
-                    </span>
-
-                </div>
+<div class="flex justify-center gap-4">
+<h1 class="text-3xl shadow-2xs italic text-green-600  text-center">Grow better</h1>
+<h1 class="text-3xl shadow-2xs italic text-black text-center">Manage smarter.</h1>
+</div>
 
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
 
-                  
-                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
-
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-500 text-sm">Références</span>
-                            <span class="w-10 h-10 rounded-xl bg-green-100 flex items-center justify-center">
-                                🌱
-                            </span>
-                        </div>
-
-                        <h3 id="total-plants" class="text-3xl font-bold mt-4">
-                            0
-                        </h3>
-
-                        <p class="text-xs text-gray-400 mt-2">Plantes enregistrées</p>
-
-                    </article>
+<h3 class="text-xl font-semibold text-green-800 p-8">Voir la performance de votre inventaire</h3>
 
 
-                
-                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
-
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-500 text-sm">Stock total</span>
-                            <span class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center">
-                                📦
-                            </span>
-                        </div>
-
-                        <h3 id="total-quantity" class="text-3xl font-bold mt-4">
-                            0
-                        </h3>
-
-                        <p class="text-xs text-gray-400 mt-2">Unités disponibles</p>
-
-                    </article>
-
-
-                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
-
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-500 text-sm">Valeur du stock</span>
-                            <span class="w-10 h-10 rounded-xl bg-yellow-100 flex items-center justify-center">
-                                💰
-                            </span>
-                        </div>
-
-                        <h3 id="total-value" class="text-3xl font-bold mt-4">
-                            0 DH
-                        </h3>
-
-                        <p class="text-xs text-gray-400 mt-2">Valeur totale estimée</p>
-
-                    </article>
+<section id="infos-global">
+    <div class="grid grid-cols-4 justify-between gap-5 text-center ">
+        <span class="border-2 bg-white rounded-2xl p-4">
+             <p class="text-gray-500 font-semibold text-2xl">Références</p>
+                <h3 id="totalPlants" class="text-3xl font-bold mt-4">0</h3>
+                <p class="text-xs text-gray-400 mt-2">Plantes enregistrées</p>
+        </span>
+         <span class="border-2 bg-white rounded-2xl p-4 ">
+             <p class="text-gray-500 font-semibold text-2xl">Stock total</p>
+                <h3 id="stockTotal" class="text-3xl font-bold mt-4">0</h3>
+                <p class="text-xs text-gray-400 mt-2">Unités disponibles</p>
+        </span>
+         <span class="border-2 bg-white rounded-2xl p-4">
+         <p class="text-gray-500 font-semibold text-2xl">Valeur du stock</p>
+                <h3 id="stockValue" class="text-3xl font-bold mt-4">0 DH</h3>
+                <p class="text-xs text-gray-400 mt-2">Valeur totale estimée</p>
+        </span>
+         <span class="border-2 bg-white rounded-2xl p-4">
+       <p class="text-gray-500 font-semibold text-2xl">Stock critique</p>
+                <h3 id="rupture" class="text-3xl font-bold text-red-600 mt-4">0</h3>
+                <p class="text-xs text-gray-400 mt-2">Plantes à réapprovisionner</p>
+        </span>
+    </div>
+</section>
 
 
-                   
-                    <article class="bg-white rounded-2xl p-6 soft-shadow border border-green-50">
 
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-500 text-sm">Stock critique</span>
-                            <span class="w-10 h-10 rounded-xl bg-red-100 flex items-center justify-center">
-                                ⚠️
-                            </span>
-                        </div>
+<section class=" flex">
+    <div class="border-2 rounded-2xl bg-white min-w-full flex flex-col  mt-10">
+        <h1 class="font-stretch-200% text-green-700 p-4 border-b-2">CLIMAT CENTER</h1>
+        <p class="font-black p-4 text-2xl">Météo & Environnement</p>
+    
 
-                        <h3 id="critical-stock-count" class="text-3xl font-bold mt-4 text-red-600">
-                            0
-                        </h3>
 
-                        <p class="text-xs text-gray-400 mt-2">Plantes à réapprovisionner</p>
+     <form id="searchCity" class="flex gap-10 p-6 items-center">
 
-                    </article>
+        <input type="text"
+            placeholder="Ex: Casablanca, Safi..."
+            class="w-full rounded-xl border bg-gray-200   p-3"
+            required>
 
-                </div>
+        <button type="submit"
+            class="bg-green-900 text-white px-6 py-3 rounded-xl hover:bg-green-500 transition">
+            Rechercher
+        </button>
+        
+    </form>
 
-            </section>
+    <p class="p-6">Recherchez une ville pour afficher les conditions météo.</p>
+
+    </div>
+</section>
 
 
 
 
 
-</body>
+            
+    <section id="inventaire" class="bg-green-300 rounded-2xl border-2 mt-10 p-6  mb-12">
+
+        <div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">Mon inventaire</h2>
+                <p class="text-gray-500 text-sm mt-1">
+                    Recherchez et gérez vos plantes
+                </p>
+            </div>
+
+            <form id="rechercherInput" class="flex gap-3">
+
+                <input
+                    type="text"
+                    id="rechercher"
+                    placeholder="Rechercher une plante..."
+                    class="p-3 bg-white rounded-xl border-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                >
+
+                <button
+                    type="submit"
+                    class="bg-green-900 text-white px-5 py-3 rounded-xl hover:bg-green-800 transition"
+                >
+                    Rechercher
+                </button>
+
+            </form>
+
+        </div>
+
+        <div id="plants-container" class="grid grid-cols-4  gap-6"> </div>
+        <div id="pagination" class="flex justify-center gap-2 mt-6"></div>
+       
+
+    </section>
+
 <footer class="w-full  bg-green-300 border-t-2 border-green-950 mt-10 p-6">
 
     <div class="flex justify-between items-center px-8">
@@ -141,17 +136,10 @@
             <h2 class="font-bold text-2xl text-green-800">FloraDesk</h2>
         </div>
 
-        <nav class="flex gap-8">
-            <a href="#" class="text-green-900 font-semibold transition-transform duration-300 hover:scale-150">Accueil</a>
-
-            <a href="#" class="text-green-900 font-semibold transition-transform duration-300 hover:scale-150">Produits</a>
-
-            <a href="#" class="text-green-900 font-semibold transition-transform duration-300 hover:scale-150">Favoris</a>
-
-            <a href="#" class="text-green-900 font-semibold transition-transform duration-300 hover:scale-150">Contact</a>
-        </nav>
+        
 
     </div>
+
 
     <div class="border-t border-green-800 mt-5 pt-4 text-center">
         <p class="text-green-900 text-sm">
@@ -162,11 +150,11 @@
 </footer>
 
     
-<script  src="api.js"></script>
-<script  src="dashboard.js"></script>
-<script  src="filter.js"></script>
-<script  src="main.js"></script>
-<script  src="stock.js"></script>
-<script  src="weather.js"></script>
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/main.js"></script>
+<script src="js/stock.js"></script>
+<script src="js/weather.js"></script>
 </body>
 </html>
