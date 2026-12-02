@@ -1,11 +1,37 @@
-
+//main.js
+  
+  let currentPage = 1;
+    let plantsPerPage = 12;
+    let plants = [];
 async function afficherplants(){
     const response = await fetch('./plants.json')
     const data = await response.json();
-    const plants =  data.plants;
-console.log(data.plants);
+        plants =  data.plants;
+
+
+    let stockTotal = document.querySelector("#stockTotal");
+    stockTotal.textContent = plants.reduce((total , plant)=>total + plant.quantity, 0);
+
+    let stockValue = document.querySelector("#stockValue");
+    stockValue.textContent = plants.reduce((total , plants)=>total + (plants.quantity * plants.price), 0);
+
+    let totalPlants = document.querySelector("#totalPlants");
+    totalPlants.textContent = plants.length
+
+
+    let rupture = document.querySelector("#rupture");
+    rupture.textContent = plants.filter(plants=>plants.quantity<= 5).length;
+
+
+
     const container = document.getElementById("plants-container");
-    plants.forEach( plant =>{
+
+    let start =(currentPage -1)* plantsPerPage;
+    let end = start + plantsPerPage;
+
+    let plantsToShow = plants.slice(start, end);
+    container.innerHTML = "";
+    plantsToShow.forEach( plant =>{
    container.innerHTML += `
     <div class="bg-white p-4 border-4 shadow-2xl rounded-lg hover:scale-105 transition-transform duration-1200">
 
@@ -22,25 +48,35 @@ console.log(data.plants);
 
         <p class="font-bold mt-3 text-green-700">
             ${plant.price} DH
+
         </p>
-
+        <div class="flex justify-around">
+       <button onclick="modifierPlant('${plant.id}')" type="button"
+    class="bg-green-300 duration-200 p-2 hover:scale-110 hover:bg-green-400">
+    Modifier
+</button>
+        <button type="submit" class="bg-red-300 p-2 hover:scale-110 hover:bg-amber-600 duration-200" >supprimer</button>
     </div>
-`;
 
+`;
+pagination();
 })
 }
 
  afficherplants()
 
 
+ function pagination (){
+    let pagination = document.querySelector("#pagination");
+    let totalpagees= Math.ceil(plants.length / plantsPerPage);
 
 
+    pagination.innerHTML = "";
 
-
-
-
-
-
-
-
-
+    
+    for(let i=1 ; i<=totalpagees; i++){
+        pagination.innerHTML +=`
+        <button onclick="changerPage(${i})"
+        class="border px-3 py-2 rounded">${i}</button>`
+    }
+ }

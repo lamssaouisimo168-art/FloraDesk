@@ -86,10 +86,7 @@
 </section>
 
 
-
-
-
-            
+       
     <section id="inventaire" class="bg-green-300 rounded-2xl border-2 mt-10 p-6  mb-12">
 
         <div class="flex flex-wrap justify-between items-center gap-4 mb-6">
@@ -122,8 +119,56 @@
         </div>
 
         <div id="plants-container" class="grid grid-cols-4  gap-6"> </div>
-        <div id="pagination" class="flex justify-center gap-2 mt-6"></div>
+        <div id="pagination" class="flex bg-amber-50 justify-center gap-2 mt-6"></div>
        
+<div id="modal" class="hidden fixed inset-0 bg-black/50 flex justify-center items-center p-4">
+
+    <div class="bg-white w-full max-w-lg p-6 rounded-xl">
+
+        <div class="flex justify-between items-center mb-5">
+            <h2 class="text-2xl font-bold text-green-800">Modifier une plante</h2>
+
+            <button id="closeModal" type="button" class="text-xl">
+                ✕
+            </button>
+        </div>
+
+        <form id="modifierForm" class="space-y-3">
+
+            <input type="text" id="name" placeholder="Nom de la plante"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="text" id="scientificName" placeholder="Nom scientifique"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="text" id="category" placeholder="Catégorie"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="text" id="exposition" placeholder="Exposition"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="text" id="watering" placeholder="Arrosage"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="number" id="quantity" placeholder="Quantité"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="number" id="price" placeholder="Prix"
+                class="w-full border p-3 rounded-lg">
+
+            <input type="text" id="image" placeholder="Lien de l'image"
+                class="w-full border p-3 rounded-lg">
+
+            <button type="submit"
+                class="w-full bg-green-700 text-white p-3 rounded-lg hover:bg-green-800">
+                Enregistrer les modifications
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
 
     </section>
 
