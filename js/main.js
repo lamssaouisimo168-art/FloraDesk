@@ -1,13 +1,15 @@
 //main.js
-  
   let currentPage = 1;
     let plantsPerPage = 12;
     let plants = [];
+    let dataChargee = false;
 async function afficherplants(){
-    const response = await fetch('./plants.json')
+   if (!dataChargee) {
+    const response = await fetch('./plants.json');
     const data = await response.json();
-        plants =  data.plants;
-
+    plants = data.plants;
+    dataChargee = true;
+}
 
     let stockTotal = document.querySelector("#stockTotal");
     stockTotal.textContent = plants.reduce((total , plant)=>total + plant.quantity, 0);
@@ -55,13 +57,20 @@ async function afficherplants(){
     class="bg-green-300 duration-200 p-2 hover:scale-110 hover:bg-green-400">
     Modifier
 </button>
-        <button type="submit" class="bg-red-300 p-2 hover:scale-110 hover:bg-amber-600 duration-200" >supprimer</button>
-    </div>
+       <button onclick="supprimerPlant('${plant.id}')" type="button"
+class="bg-red-300 p-2 hover:scale-110 hover:bg-amber-600 duration-200">
+    Supprimer
+</button>
+</div>
+
 
 `;
-pagination();
+
+
 })
-}
+ pagination()
+};
+
 
  afficherplants()
 
@@ -73,10 +82,25 @@ pagination();
 
     pagination.innerHTML = "";
 
-    
+      
     for(let i=1 ; i<=totalpagees; i++){
         pagination.innerHTML +=`
         <button onclick="changerPage(${i})"
         class="border px-3 py-2 rounded">${i}</button>`
     }
  }
+
+
+ function supprimerPlant(id) {
+   
+    plants = plants.filter(plant => plant.id != id);
+
+    alert("La plante est supprimée");
+
+    afficherplants();
+}
+
+function changerPage(page) {
+    currentPage = page;
+    afficherplants();
+}

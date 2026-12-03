@@ -2,16 +2,16 @@
 
 
 function modifierPlant(id) {
-    let selectedPlant = plants.find(plant => plant.id == id);
+    let select = plants.find(plant => plant.id == id);
 
-    document.querySelector("#name").value = selectedPlant.name;
-    document.querySelector("#scientificName").value = selectedPlant.scientificName;
-    document.querySelector("#category").value = selectedPlant.category;
-    document.querySelector("#exposition").value = selectedPlant.exposition;
-    document.querySelector("#watering").value = selectedPlant.watering;
-    document.querySelector("#quantity").value = selectedPlant.quantity;
-    document.querySelector("#price").value = selectedPlant.price;
-    document.querySelector("#image").value = selectedPlant.image;
+    document.querySelector("#name").value = select.name;
+    document.querySelector("#scientificName").value = select.scientificName;
+    document.querySelector("#category").value = select.category;
+    document.querySelector("#exposition").value = select.exposition;
+    document.querySelector("#watering").value = select.watering;
+    document.querySelector("#quantity").value = select.quantity;
+    document.querySelector("#price").value = select.price;
+    document.querySelector("#image").value = select.image;
 
     document.querySelector("#modal").classList.remove("hidden");
 }
