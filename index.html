@@ -97,7 +97,15 @@
                     Recherchez et gérez vos plantes
                 </p>
             </div>
-
+            <button onclick="ajouterPlant()" type="button" class="bg-green-900 text-white px-5 py-3 rounded-xl hover:bg-green-800">
+                     + Ajouter une plante
+            </button>
+                
+            <select id="triPrix" class="border-2 bg-white" >
+                    <option  value = "tri par">tri par</option>
+                     <option id="prix-croissant" value="croissant">prix croissant </option>
+                     <option value="prix decroissant">prix décroissant</option>
+            </select>
             <form id="rechercherInput" class="flex gap-3">
 
                 <input
@@ -126,7 +134,7 @@
     <div class="bg-white w-full max-w-lg p-6 rounded-xl">
 
         <div class="flex justify-between items-center mb-5">
-            <h2 class="text-2xl font-bold text-green-800">Modifier une plante</h2>
+            <h2 id="modalTitle" class="text-2xl font-bold text-green-800">Modifier une plante</h2>
 
             <button id="closeModal" type="button" class="text-xl">
                 ✕

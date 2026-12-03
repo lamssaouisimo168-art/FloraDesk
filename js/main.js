@@ -104,3 +104,46 @@ function changerPage(page) {
     currentPage = page;
     afficherplants();
 }
+
+
+
+function afficherResultat(items){
+    let container = document.querySelector("#plants-container");
+
+    container.innerHTML = "";
+    
+
+    items.forEach(plant=> {
+        container.innerHTML+= `<div class="bg-white p-4 border-4 shadow-2x1 rounded-lg ">
+            <img src ="${plant.image}" class="w-full h-40 rounded-lg"></img>
+            <h2 class="text-lg font-bold mt-3">${plant.name}</h2>
+            <p>${plant.scientificName}</p>
+            <p>Catégorie : ${plant.category}</p>
+            <p>Quantité : ${plant.quantity}</p>
+            <p>${plant.price} DH</p>
+        </div>
+`;
+
+    });
+    if(items.length === 0){
+        container.innerHTML = `
+        <p>Aucune plante ne correspond à votre recherche.`
+    }
+}
+
+
+
+let form = document.querySelector("#rechercherInput");
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    let recherche = document.querySelector("#rechercher").value.toLowerCase();
+
+    let resultat = plants.filter(plant =>
+        plant.name.toLowerCase().includes(recherche)
+    );
+
+    afficherResultat(resultat);
+});
+
