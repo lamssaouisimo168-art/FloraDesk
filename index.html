@@ -101,11 +101,22 @@
                      + Ajouter une plante
             </button>
                 
-            <select id="triPrix" class="border-2 bg-white" >
-                    <option  value = "tri par">tri par</option>
-                     <option id="prix-croissant" value="croissant">prix croissant </option>
-                     <option value="prix decroissant">prix décroissant</option>
-            </select>
+        <select id="triPrix" class="border-2 bg-white p-2">
+                        <option value="">Trier par</option>
+                        <option value="croissant">Prix croissant</option>
+                        <option value="decroissant">Prix décroissant</option>
+                        <option value="quantite">Quantité</option>
+                        <option value="nom">Nom A-Z</option>
+        </select>
+
+            <select id="filterCategory" class="border-2 bg-white p-2">
+    <option value="">Toutes les catégories</option>
+    <option value="Arbre fruitier">Arbre fruitier</option>
+    <option value="Aromatique">Aromatique</option>
+    <option value="Plante d'intérieur">Plante d'intérieur</option>
+    <option value="Plante ornementale">Plante ornementale</option>
+    <option value="Succulente">Succulente</option>
+</select>
             <form id="rechercherInput" class="flex gap-3">
 
                 <input

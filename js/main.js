@@ -4,12 +4,37 @@
     let plants = [];
     let dataChargee = false;
 async function afficherplants(){
-   if (!dataChargee) {
-    const response = await fetch('./plants.json');
-    const data = await response.json();
-    plants = data.plants;
-    dataChargee = true;
-}
+
+    const container = document.querySelector("#plants-container");
+
+    if (!dataChargee) {
+
+        container.innerHTML = "<p>Chargement...</p>";
+
+        try {
+            const response = await fetch('./plants.json');
+
+            if (!response.ok) {
+                throw new Error("Erreur de chargement");
+            }
+
+            const data = await response.json();
+
+            plants = data.plants;
+            dataChargee = true;
+
+        } catch(error) {
+
+            container.innerHTML = `
+                <p class="text-red-600">
+                    Impossible de charger les plantes.
+                </p>
+            `;
+
+            console.log(error);
+            return;
+        }
+    }
 
     let stockTotal = document.querySelector("#stockTotal");
     stockTotal.textContent = plants.reduce((total , plant)=>total + plant.quantity, 0);
@@ -26,14 +51,25 @@ async function afficherplants(){
 
 
 
-    const container = document.getElementById("plants-container");
 
     let start =(currentPage -1)* plantsPerPage;
     let end = start + plantsPerPage;
 
     let plantsToShow = plants.slice(start, end);
-    container.innerHTML = "";
-    plantsToShow.forEach( plant =>{
+
+container.innerHTML = "";
+
+if(plantsToShow.length === 0){
+
+    container.innerHTML = `
+        <p class="text-gray-600 text-center col-span-4 p-8">
+            Aucune plante disponible.
+        </p>
+    `;
+
+} else {
+
+plantsToShow.forEach( plant =>{
    container.innerHTML += `
     <div class="bg-white p-4 border-4 shadow-2xl rounded-lg hover:scale-105 transition-transform duration-1200">
 
@@ -62,12 +98,13 @@ class="bg-red-300 p-2 hover:scale-110 hover:bg-amber-600 duration-200">
     Supprimer
 </button>
 </div>
+</div>
 
 
 `;
 
 
-})
+})}
  pagination()
 };
 
@@ -120,6 +157,17 @@ function afficherResultat(items){
             <p>${plant.scientificName}</p>
             <p>Catégorie : ${plant.category}</p>
             <p>Quantité : ${plant.quantity}</p>
+            ${plant.quantity <= 5 ? `
+    <span class="bg-red-500 text-white px-3 py-1 rounded">
+        Stock critique
+    </span>
+` : ""}
+
+${plant.quantity <= 5 ? `
+    <span class="bg-red-500 text-white px-3 py-1 rounded">
+        Stock critique
+    </span>
+` : ""}
             <p>${plant.price} DH</p>
         </div>
 `;

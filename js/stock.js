@@ -26,25 +26,86 @@ closeModal.addEventListener("click", () => {
     modal.classList.add("hidden");
 });
 
+function validerFormulaire(){
+
+    let name = document.querySelector("#name").value.trim();
+    let category = document.querySelector("#category").value.trim();
+    let exposition = document.querySelector("#exposition").value.trim();
+    let quantity = document.querySelector("#quantity").value;
+    let price = document.querySelector("#price").value;
+    let image = document.querySelector("#image").value.trim();
+
+    let regexNom = /^[A-Za-zÀ-ÿ\s'-]{2,40}$/;
+    let regexTexte = /^[A-Za-zÀ-ÿ\s'-]{2,40}$/;
+    let regexImage = /^https?:\/\/.+\.(jpg|jpeg|png|webp)$/i;
+
+    if(!regexNom.test(name)){
+        alert("Nom invalide");
+        return false;
+    }
+
+    if(!regexTexte.test(category)){
+        alert("Catégorie invalide");
+        return false;
+    }
+
+    if(!regexTexte.test(exposition)){
+        alert("Exposition invalide");
+        return false;
+    }
+
+    if(quantity === "" || Number(quantity) < 0 || !Number.isInteger(Number(quantity))){
+        alert("Quantité invalide");
+        return false;
+    }
+
+    if(price === "" || Number(price) <= 0){
+        alert("Prix invalide");
+        return false;
+    }
+
+    if(image !== "" && !regexImage.test(image)){
+        alert("URL image invalide");
+        return false;
+    }
+
+    return true;
+}
 
 let modifierForm = document.querySelector("#modifierForm");
 
-modifierForm.addEventListener("submit" ,(e)=>{
+
+modifierForm.addEventListener("submit", (e) => {
     e.preventDefault();
 
-    let plant = plants.find(plant => plant.id == plantAModifier);
-    plant.name = document.querySelector("#name").value;
-    plant.scientificName = document.querySelector("#scientificName").value;
-    plant.category = document.querySelector("#category").value;
-    plant.exposition = document.querySelector("#exposition").value;
-    plant.watering = document.querySelector("#watering").value;
-    plant.quantity = Number(document.querySelector("#quantity").value);
-    plant.price = Number(document.querySelector("#price").value);
-    plant.image = document.querySelector("#image").value;
+    if(!validerFormulaire()){
+    return;
+}
+
+    let plant = {
+        id: plantAModifier,
+        name: document.querySelector("#name").value,
+        scientificName: document.querySelector("#scientificName").value,
+        category: document.querySelector("#category").value,
+        exposition: document.querySelector("#exposition").value,
+        watering: document.querySelector("#watering").value,
+        quantity: Number(document.querySelector("#quantity").value),
+        price: Number(document.querySelector("#price").value),
+        image: document.querySelector("#image").value
+    };
+
+    if (plantAModifier) {
+        let index = plants.findIndex(p => p.id == plantAModifier);
+        plants[index] = plant;
+    } else {
+        plant.id = "plt-" + Date.now();
+        plants.push(plant);
+    }
 
     modal.classList.add("hidden");
+    currentPage = 1;
     afficherplants();
-})
+});
 
 
 
