@@ -69,7 +69,7 @@
      <form id="searchCity" class="flex gap-10 p-6 items-center">
 
         <input type="text"
-            placeholder="Ex: Casablanca, Safi..."
+           id="cityInput" placeholder="Ex: Casablanca, Safi..."
             class="w-full rounded-xl border bg-gray-200   p-3"
             required>
 
@@ -80,7 +80,50 @@
         
     </form>
 
-    <p class="p-6">Recherchez une ville pour afficher les conditions météo.</p>
+        <div class="px-6 pb-6 flex flex-col gap-4">
+
+        <select id="citySelect" class="border-2 bg-white p-2 rounded-xl w-fit">
+            <option value="">Ou choisir une ville</option>
+            <option value="Rabat">Rabat</option>
+            <option value="Youssoufia">Youssoufia</option>
+            <option value="Nador">Nador</option>
+            <option value="Safi">Safi</option>
+            <option value="Casablanca">Casablanca</option>
+            <option value="Agadir">Agadir</option>
+            <option value="Marrakech">Marrakech</option>
+            <option value="Meknès">Meknès</option>
+        </select>
+
+        <p id="meteoHint" class="text-gray-600">
+            Recherchez une ville pour afficher les conditions météo.
+        </p>
+
+        <p id="meteoLoader" class="hidden text-green-800 font-semibold animate-pulse">
+            Chargement de la météo...
+        </p>
+
+        <p id="meteoError" role="alert" class="hidden text-red-600 font-semibold"></p>
+
+        <div id="meteoResult" class="hidden">
+            <h3 id="meteoVille" class="text-2xl font-bold text-green-800"></h3>
+            <div class="grid grid-cols-3 gap-4 text-center mt-4">
+                <div class="border-2 rounded-2xl p-4">
+                    <p class="text-gray-500">Température</p>
+                    <p id="meteoTemp" class="text-3xl font-bold"></p>
+                </div>
+                <div class="border-2 rounded-2xl p-4">
+                    <p class="text-gray-500">Vent</p>
+                    <p id="meteoVent" class="text-3xl font-bold"></p>
+                </div>
+                <div class="border-2 rounded-2xl p-4">
+                    <p class="text-gray-500">Précipitations</p>
+                    <p id="meteoPluie" class="text-3xl font-bold"></p>
+                </div>
+            </div>
+            <p id="meteoConseil" class="mt-4 p-4 rounded-xl bg-green-100 text-green-900 font-semibold"></p>
+        </div>
+
+    </div>
 
     </div>
 </section>
@@ -207,7 +250,7 @@
 
     <div class="border-t border-green-800 mt-5 pt-4 text-center">
         <p class="text-green-900 text-sm">
-            © 2026 FloraDesk - Tous droits réservés.
+           FloraDesk - Tous droits réservés.
         </p>
     </div>
 
