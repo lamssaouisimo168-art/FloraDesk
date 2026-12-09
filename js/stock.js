@@ -35,8 +35,8 @@ function validerFormulaire(){
     let price = document.querySelector("#price").value;
     let image = document.querySelector("#image").value.trim();
 
-    let regexNom = /^[A-Za-zÀ-ÿ\s'-]{2,40}$/;
-    let regexTexte = /^[A-Za-zÀ-ÿ\s'-]{2,40}$/;
+    let regexNom = /^[A-Za-z\s'-]{2,40}$/;
+    let regexTexte = /^[A-Za-z\s'-]{2,40}$/;
     let regexImage = /^https?:\/\/.+\S)$/i;
 
     if(!regexNom.test(name)){
