@@ -37,7 +37,7 @@ function validerFormulaire(){
 
     let regexNom = /^[A-Za-zÀ-ÿ\s'-]{2,40}$/;
     let regexTexte = /^[A-Za-zÀ-ÿ\s'-]{2,40}$/;
-    let regexImage = /^https?:\/\/.+\.(jpg|jpeg|png|webp)$/i;
+    let regexImage = /^https?:\/\/.+\S)$/i;
 
     if(!regexNom.test(name)){
         alert("Nom invalide");

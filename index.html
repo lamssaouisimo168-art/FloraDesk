@@ -10,7 +10,7 @@
 
 
 
-<header class="w-full h-20 bg-green-300 border-b-2 border-green-950 flex items-center       justify-between px-8">
+<header class="w-full min-h-20 bg-green-300 border-b-2 border-green-950 flex flex-wrap items-center justify-between gap-3 px-4 md:px-8 py-3">
 
         <div class="flex items-center gap-2">
             <img src="assets/plant (1).png" alt="Logo" class="w-12 h-12">
@@ -22,7 +22,7 @@
 </span>
 
 </header>
-<div class="flex justify-center gap-4">
+<div class="flex flex-wrap justify-center gap-2 px-3 text-center">
 <h1 class="text-3xl shadow-2xs italic text-green-600  text-center">Grow better</h1>
 <h1 class="text-3xl shadow-2xs italic text-black text-center">Manage smarter.</h1>
 </div>
@@ -33,7 +33,7 @@
 
 
 <section id="infos-global">
-    <div class="grid grid-cols-4 justify-between gap-5 text-center ">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 px-4 text-center">
         <span class="border-2 bg-white rounded-2xl p-4">
              <p class="text-gray-500 font-semibold text-2xl">Références</p>
                 <h3 id="totalPlants" class="text-3xl font-bold mt-4">0</h3>
@@ -66,7 +66,7 @@
     
 
 
-     <form id="searchCity" class="flex gap-10 p-6 items-center">
+     <form id="searchCity" class="flex flex-col sm:flex-row gap-3 p-4 md:p-6 items-stretch">
 
         <input type="text"
            id="cityInput" placeholder="Ex: Casablanca, Safi..."
@@ -74,7 +74,7 @@
             required>
 
         <button type="submit"
-            class="bg-green-900 text-white px-6 py-3 rounded-xl hover:bg-green-500 transition">
+            class="bg-green-900 text-white px-6 py-3 rounded-xl w-full sm:w-auto hover:bg-green-500 transition">
             Rechercher
         </button>
         
@@ -106,7 +106,7 @@
 
         <div id="meteoResult" class="hidden">
             <h3 id="meteoVille" class="text-2xl font-bold text-green-800"></h3>
-            <div class="grid grid-cols-3 gap-4 text-center mt-4">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center mt-4">
                 <div class="border-2 rounded-2xl p-4">
                     <p class="text-gray-500">Température</p>
                     <p id="meteoTemp" class="text-3xl font-bold"></p>
@@ -130,9 +130,9 @@
 
 
        
-    <section id="inventaire" class="bg-green-300 rounded-2xl border-2 mt-10 p-6  mb-12">
+    <section id="inventaire" class="bg-green-300 rounded-2xl border-2 mt-10 p-3 sm:p-6 mb-12">
 
-        <div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+        <div class="flex flex-col sm:flex-row flex-wrap justify-between items-center gap-4 mb-6">
 
             <div>
                 <h2 class="text-2xl font-bold text-gray-800">Mon inventaire</h2>
@@ -179,10 +179,8 @@
             </form>
 
         </div>
-
-        <div id="plants-container" class="grid grid-cols-4  gap-6"> </div>
-        <div id="pagination" class="flex bg-amber-50 justify-center gap-2 mt-6"></div>
-       
+            <div id="plants-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+                <div id="pagination" class="flex flex-wrap justify-center gap-2 mt-6"></div>
 <div id="modal" class="hidden fixed inset-0 bg-black/50 flex justify-center items-center p-4">
 
     <div class="bg-white w-full max-w-lg p-6 rounded-xl">

@@ -40,4 +40,3 @@ filterCategory.addEventListener("change", ()=>{
     afficherResultat(result);
 
 });
-
