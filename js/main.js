@@ -71,7 +71,7 @@ if(plantsToShow.length === 0){
 
 plantsToShow.forEach( plant =>{
    container.innerHTML += `
-    <div class="bg-white p-4 border-4 shadow-2xl rounded-lg hover:scale-105 transition-transform duration-1200">
+    <div data-category = "${plant.category}" class="plant-card bg-white p-4 border-4 shadow-2xl rounded-lg hover:scale-105 transition-transform duration-1200">
 
         <img src="${plant.image}" class="w-full h-40 rounded">
 
@@ -105,6 +105,7 @@ class="bg-red-300 p-2 hover:scale-110 hover:bg-amber-600 duration-200">
 
 
 })}
+
  pagination()
 };
 
@@ -195,3 +196,15 @@ form.addEventListener("submit", (e) => {
     afficherResultat(resultat);
 });
 
+
+
+
+function filter(){
+    const cart = document.querySelectorAll(".plant-card");
+
+    cart.forEach(cart=>{
+        if(cart.dataset.category === "Aromatique"){
+            cart.style.backgroundColor = "red"
+        }
+    })
+}
